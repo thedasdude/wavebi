@@ -2,13 +2,12 @@
  
 ## Getting started
  
-Wavebi runs in the browser. There is nothing to install: it is a single page, `dist/index.html`.
+Wavebi runs in the browser. There is nothing to install: it is a single page.
  
 ### Open it
  
-- **Published version:** open the Wavebi link you were given.
-- **From this repository:** open `dist/index.html` in Chrome, Edge, Firefox, or Safari.
-Wavebi needs an internet connection for its fonts and for PDF import, which loads its PDF reader on demand. Everything else works offline.
+* Live app: https://thedasdude.github.io/wavebi/
+* Or download this repository and open `index.html` in Chrome, Edge, Firefox, or Safari. Wavebi needs an internet connection for its fonts and for PDF import, which loads its PDF reader on demand. Everything else works offline.
  
 The first time you open it, Wavebi loads a sample project: a three-floor office with a passive DAS carrying LTE 1900 and LTE 700. Look around it before starting your own. You can reopen it later from **File → Open the sample project**.
  
@@ -79,10 +78,10 @@ node test/smoke.js
 ## Tech stack
  
 - **Front end:** plain JavaScript, HTML, and CSS, with no framework. The plan, schematic, and 3D views are drawn with the browser's 2D canvas; there is no WebGL.
-- **Build:** a short Node script (`build.js`) joins the source files into one self-contained `dist/index.html` of about 350 KB. There is no bundler and no transpiler.
+- **Build:** A short Node script (`build.js`) joins the source files into one self-contained `dist/index.html` of about 350 KB. There is no bundler and no transpiler.
 - **Code layout:** `src/core` is the engine: parts catalog, project model, link budget, propagation, wall detection, automation, and report tables. It has no browser dependencies, so it can run in Node or sit behind a different front end. `src/ui` is the interface.
 - **External libraries:** pdf.js 3.11, loaded from a CDN only when a PDF plan is imported. Fonts are Sofia Sans Semi Condensed and Sofia Sans Condensed from Google Fonts.
-- **Data:** projects are saved as `.wavebi.json` files, and the browser keeps a draft of the open project in IndexedDB. There is no server, database, or user account.
+- **Data:** Projects are saved as `.wavebi.json` files, and the browser keeps a draft of the open project in IndexedDB. There is no server, database, or user account.
 - **Hosting:** any static host. The page needs nothing but a browser.
 - **Tests:** engine results are checked in Node against hand calculations; the interface is driven in headless Chrome with Playwright.
 ## Status
@@ -120,4 +119,4 @@ Built by Victor, [The DAS Dude](https://thedasdude.com). I'm a product manager w
 
 ## License
 
-<!-- e.g. MIT, or "All rights reserved" if the code is not open source -->
+All rights reserved

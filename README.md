@@ -1,5 +1,7 @@
 # Wavebi
- 
+
+![Wavebi demo](https://raw.githubusercontent.com/thedasdude/wavebi/main/wavebi-demo.gif)
+
 ## Getting started
  
 Wavebi runs in the browser. There is nothing to install: it is a single page.
